@@ -1,0 +1,60 @@
+{
+  "note": "EXAMPLE DATA ONLY. All companies, towns and links are fake.",
+  "settings": {
+    "payFloor": 60000
+  },
+  "postings": [
+    {
+      "id": "ex-1",
+      "title": "Example QC Inspector",
+      "company": "Example Co",
+      "town": "Exampletown",
+      "payLow": 52000,
+      "payHigh": 64000,
+      "deadline": "2026-12-16",
+      "link": "https://example.com/jobs/ex-1",
+      "notes": "Example posting. Closes soon.",
+      "status": "Found",
+      "example": true
+    },
+    {
+      "id": "ex-2",
+      "title": "Sample Materials Technician",
+      "company": "Sample Labs Inc (fake)",
+      "town": "Sampleville",
+      "payLow": 65000,
+      "payHigh": 80000,
+      "deadline": "2026-12-18",
+      "link": "https://example.com/jobs/ex-2",
+      "notes": "Example posting.",
+      "status": "Applying",
+      "example": true
+    },
+    {
+      "id": "ex-3",
+      "title": "Placeholder Field Tester",
+      "company": "Placeholder Testing LLC (fake)",
+      "town": "Nowhere",
+      "payLow": 45000,
+      "payHigh": 55000,
+      "deadline": "2026-12-10",
+      "link": "https://example.com/jobs/ex-3",
+      "notes": "Example posting. Deadline already passed.",
+      "status": "Applied",
+      "example": true
+    },
+    {
+      "id": "ex-4",
+      "title": "Demo Quality Auditor",
+      "company": "Demo Corp (fake)",
+      "town": "Demoville",
+      "payLow": 70000,
+      "payHigh": 90000,
+      "deadline": "",
+      "link": "https://example.com/jobs/ex-4",
+      "notes": "Example posting with no deadline.",
+      "status": "Interview",
+      "example": true
+    }
+  ]
+}
